@@ -238,7 +238,7 @@ by removing ```//```. Just like with voice, this will use another character as a
 
 This line adds your character to the game. Once you made necessary adjustments, it is time to build your plugin.
 
-## Building a plugin
+## Compiling a plugin
 
 At the top change from Debug to Release.
 
