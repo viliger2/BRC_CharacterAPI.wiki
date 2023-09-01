@@ -278,7 +278,7 @@ Refer to [this](https://github.com/viliger2/BRC_CharacterAPI/wiki/Why-are-my-ska
 
 ## I don't want to install Visual Studio\It is too complicated for me
 
-Fear now, I might come up with a solution that only uses asset bundles. However, understand that the key word here "might", not because I can't but because I might not be arsed to do it
+Fear not, I might come up with a solution that only uses asset bundles. However, understand that the key word here "might", not because I can't but because I might not be arsed to do it
 
 ## I have issues with my model
 
