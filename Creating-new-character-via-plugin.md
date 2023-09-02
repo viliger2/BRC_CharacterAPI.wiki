@@ -85,7 +85,7 @@ Go back to our original fbx and got to "Materials" tab. Click on "Extract materi
 
 ![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/43526b6a-090b-424b-9127-39fe6e9c43d4)
 
-## Sounds
+## Sounds (optional)
 
 Example Unity project comes with 2 things that you need for sounds - folder structure and build script. 
 
