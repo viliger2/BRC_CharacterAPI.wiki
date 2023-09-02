@@ -85,6 +85,31 @@ Go back to our original fbx and got to "Materials" tab. Click on "Extract materi
 
 ![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/43526b6a-090b-424b-9127-39fe6e9c43d4)
 
+## Sounds
+
+Example Unity project comes with 2 things that you need for sounds - folder structure and build script. 
+
+Folder structure looks like this
+
+![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/ef408d7d-e314-4794-80a4-1ca0799fadf7)
+
+each folder represents a set of sounds for the character in specific situations:
+* VoiceBoostTrick - plays when you do boost trick
+* VoiceCombo - plays when you do basic combo (tilt on an angle or jump on billboard)
+* VoiceDie - plays when character dies
+* VoiceFallingDamage - plays when character falls to bottomless pit. Oh shiiiiiiii...
+* VoiceGetHit - plays when character gets hit by police
+* VoiceJump - plays when character jump
+* VoiceTalk - plays when you select a character, when you start dancing, when you "talk" to them (you can't really talk to modded characters since they are not placed in hideout)
+
+You need to place sounds for each event in their corresponding folders. The game can use ogg and wav at the very least.
+
+Next step is very important. If you don't use example Unity project, then you have to copy script BuildAssetBundles.cs from Editor folder to your project and put it in Editor folder. This will give you new menu option "Prep Audio for Bundle". Now, after you put all sound files in correct folders, right click anywhere and select "Prep Audio for Bundle". This will rename files according to what I need to make sure I can find them in your asset bundle. If should start looking something like this.
+
+![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/fe1e969b-58cb-4b13-9817-83a8cd343da9)
+
+If your files have postfixes on them - you did everything correctly. Now mark all soundfiles to your asset bundle. You can select multiple files with Shift-Click. **Marking folders won't work.**
+
 ## Personal graffiti (optional)
 
 You add custom personal graffiti. In-game personal graffiti are 256x256 images, your source image can be smaller (I use original JSR assets which are 128x128), can be larger, just to look good it needs to be square. Import your image into the project, select the image and remember to select "Alpha Source" as "Input Texture Alpha". Other than that you can leave everything as default, maybe change compression and resize algorithms, but that is up to you. Make a new material (you can copy Beat's graffiti) and use your image as source texture. Add BOTH material and source image to your asset bundle.
@@ -146,7 +171,6 @@ namespace BeatCharacterAPI
             beat.characterPrefab = bundle.LoadAsset<GameObject>("beat_no_blades");
             beat.defaultOutfit = 0;
             beat.defaultMoveStyle = MoveStyle.INLINE;
-            beat.tempAudioBase = Characters.legendFace;
             beat.freestyleType = ModdedCharacterConstructor.FreestyleType.freestyle16;
             beat.bounceType = ModdedCharacterConstructor.BounceType.softbounce3;
             beat.AddOutfit(bundle.LoadAsset<Material>("beatDefault.mat"), "Jet Set");
@@ -155,6 +179,8 @@ namespace BeatCharacterAPI
             beat.AddOutfit(bundle.LoadAsset<Material>("beatCorn.mat"), "Corn");
             beat.AddPersonalGraffiti("Beat", "Beat", bundle.LoadAsset<Material>("beatGraffiti.mat"), bundle.LoadAsset<Texture>("graffitiTexture.png"));
             //beat.personalGraffitiBase = Characters.blockGuy;
+            beat.audioClips = bundle.LoadAllAssets<AudioClip>().ToList();
+            //beat.tempAudioBase = Characters.legendFace;
 
             beat.CreateModdedCharacter();
         }
@@ -199,10 +225,6 @@ Character's default outfit, can be values from 0 to 3.
 
 Character's default movestyle. INLINE are skates, BMX is bike and SKATEBOARD is skateboard. Do not use other values. You can put cursor before ```MoveStyle.``` and press Ctrl+Space, it will show you potential values and you can select it from there.
 
-```beat.tempAudioBase = Characters.legendFace;```
-
-Audio base for our character. Characters with their names in the code can be found [here](https://cdn.discordapp.com/attachments/506130403271245825/1143345004534845490/SPOILER_VisualListBRCswitchplays.png).
-
 ```
 beat.freestyleType = ModdedCharacterConstructor.FreestyleType.freestyle16;
 beat.bounceType = ModdedCharacterConstructor.BounceType.softbounce3;
@@ -226,13 +248,21 @@ If you don't want to add multiple outfits you can just remove unnecessary lines,
 
 ```beat.AddPersonalGraffiti("Beat", "Beat", bundle.LoadAsset<Material>("beatGraffiti.mat"), bundle.LoadAsset<Texture>("graffitiTexture.png"));```
 
-This line adds your graffiti, if you don't want your character to have a graffiti, then you can remove the line entirely or comment it. First ```"Beat"``` is the name of graffiti, you will see it in bottom left corner upon applying it, second ```"Beat"``` is author's name. For now, I am not sure where it is used, probably in your phone, but personal graffitis do not show up there, so we add it just to be safe. ```bundle.LoadAsset<Material>("beatGraffiti.mat")``` is your grafitti's material, ```bundle.LoadAsset<Texture>("graffitiTexture.png")``` is your graffiti's texture. Replace the names with the ones from your prefab.
+This line adds your graffiti, if you don't want your character to have a graffiti, then you can remove the line entirely or comment it. First ```"Beat"``` is the name of graffiti, you will see it in bottom left corner upon applying it, second ```"Beat"``` is author's name. For now, I am not sure where it is used, probably in your phone, but personal graffiti do not show up there, so we add it just to be safe. ```bundle.LoadAsset<Material>("beatGraffiti.mat")``` is your grafitti's material, ```bundle.LoadAsset<Texture>("graffitiTexture.png")``` is your graffiti's texture. Replace the names with the ones from your prefab.
 
 If you don't want to use custom graffiti and want to use someone else's from the base game then remove\comment the line above and uncomment this line 
 
 ```//beat.personalGraffitiBase = Characters.blockGuy;```
 
-by removing ```//```. Just like with voice, this will use another character as a base. Please note that adding non-playable character can result in crashes, it was not tested.
+by removing ```//```. This will use another character as a base. Please note that adding non-playable character can result in crashes, it was not tested. Characters with their names in the code can be found [here](https://cdn.discordapp.com/attachments/506130403271245825/1143345004534845490/SPOILER_VisualListBRCswitchplays.png).
+
+```beat.audioClips = bundle.LoadAllAssets<AudioClip>().ToList();```
+
+This will add all of your sounds to the character. Sounds that were not properly renamed will be ignored and will only take up memory. If you don't want to use custom sounds commend the line above and uncomment the following line
+
+```//beat.tempAudioBase = Characters.legendFace;```
+
+It will serve as audio base for our character. You can find list of all characters just a bit above, at personal graffiti line.
 
 ```beat.CreateModdedCharacter();```
 
