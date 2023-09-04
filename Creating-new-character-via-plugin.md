@@ -23,7 +23,11 @@ Once opened, you will see this window
 
 ![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/01d4704a-fcf3-4a1d-aa68-0afe2216764f)
 
-Scroll down and find "Game development with Unity", tick it
+Scroll down, find ".NET Desktom development", tick it (thanks to Pouch for telling me about this)
+
+![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/f79f2e16-4775-4452-8c46-e73f1198c594)
+
+then find "Game development with Unity", tick it too
 
 ![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/636fb6f9-399c-4ece-a54c-d18f02e92bc1)
 
