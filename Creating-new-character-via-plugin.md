@@ -312,7 +312,7 @@ Refer to [this](https://github.com/viliger2/BRC_CharacterAPI/wiki/Why-are-my-ska
 
 ## I don't want to install Visual Studio\It is too complicated for me
 
-Fear not, I might come up with a solution that only uses asset bundles. However, understand that the key word here "might", not because I can't but because I might not be arsed to do it
+I am happy to report that @ActualMandM made a pluginless loader for CharacterAPI named [BRC_CharacterLoader](https://thunderstore.io/c/bomb-rush-cyberfunk/p/MandM/BRC_CharacterLoader/) (it should've been named better tbh, people might get confused).  You can follow this guide right up until the part that cover building a plugin and instead use json from BRC_CharacterLoader page. Read the mod page for more information.
 
 ## I have issues with my model
 
