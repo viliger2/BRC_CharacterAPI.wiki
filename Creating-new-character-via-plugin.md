@@ -1,6 +1,6 @@
 Okay lads, I heard you loud and clear, you want a tutorial and you will get one.
 
-First things first, we need Unity and Visual Studio. Lets start with Unity.
+First things first, we need Unity and Visual Studio. You only need Visual Studio if you want to build a plugin. If you don't, refer to [this](#I-don-t-want-to-install-Visual-Studio-It-is-too-complicated-for-me) part after making character prefab. Lets start with Unity.
 
 ## Installing Unity
 BRC uses Unity version 2021.3.27, you have two options of installing needed version. You either install it manually from [here](https://unity.com/releases/editor/archive) by finding needed version and clicking "Downloads" - "Unity Installer 64bit"
@@ -312,7 +312,7 @@ Refer to [this](https://github.com/viliger2/BRC_CharacterAPI/wiki/Why-are-my-ska
 
 ## I don't want to install Visual Studio\It is too complicated for me
 
-I am happy to report that @ActualMandM made a pluginless loader for CharacterAPI named [BRC_CharacterLoader](https://thunderstore.io/c/bomb-rush-cyberfunk/p/MandM/BRC_CharacterLoader/) (it should've been named better tbh, people might get confused).  You can follow this guide right up until the part that cover building a plugin and instead use json from BRC_CharacterLoader page. Read the mod page for more information.
+I am happy to report that [ActualMandM](https://github.com/ActualMandM) made a pluginless loader for CharacterAPI named [BRC_CharacterLoader](https://thunderstore.io/c/bomb-rush-cyberfunk/p/MandM/BRC_CharacterLoader/) (it should've been named better tbh, people might get confused).  You can follow this guide right up until the part that cover building a plugin and instead use json from BRC_CharacterLoader page. Read the mod page for more information.
 
 ## I have issues with my model
 
