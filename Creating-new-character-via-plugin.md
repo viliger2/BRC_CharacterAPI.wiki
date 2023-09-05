@@ -1,6 +1,6 @@
 Okay lads, I heard you loud and clear, you want a tutorial and you will get one.
 
-First things first, we need Unity and Visual Studio. You only need Visual Studio if you want to build a plugin. If you don't, refer to [this](#I-don-t-want-to-install-Visual-Studio-It-is-too-complicated-for-me) part after making character prefab. Lets start with Unity.
+First things first, we need Unity and Visual Studio. You only need Visual Studio if you want to build a plugin. If you don't, refer to [this](#I-don't-want-to-install-Visual-Studio\It-is-too-complicated-for-me) part after making character prefab. Lets start with Unity.
 
 ## Installing Unity
 BRC uses Unity version 2021.3.27, you have two options of installing needed version. You either install it manually from [here](https://unity.com/releases/editor/archive) by finding needed version and clicking "Downloads" - "Unity Installer 64bit"
