@@ -5,7 +5,7 @@ First things first, we need Unity and Visual Studio. You only need Visual Studio
 ## Installing Unity
 BRC uses Unity version 2021.3.27, you have two options of installing needed version. You either install it manually from [here](https://unity.com/releases/editor/archive) by finding needed version and clicking "Downloads" - "Unity Installer 64bit"
 
-![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/53e3d613-74c6-44c4-a666-cecf9612c2e3)
+![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/444f72ef-21c8-4174-9609-f6a7ea825083)
 
 or you [download and install Unity Hub](https://unity.com/download), open it and then go back to the same archive page where you can download it manually and instead click Unity Hub button. That will open installation window in Unity Hub.
 
