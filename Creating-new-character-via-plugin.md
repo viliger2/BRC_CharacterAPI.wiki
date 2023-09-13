@@ -7,9 +7,9 @@ BRC uses Unity version 2021.3.27, you have two options of installing needed vers
 
 ![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/53e3d613-74c6-44c4-a666-cecf9612c2e3)
 
-or you [download and install Unity Hub](https://unity.com/download), open it and then go back to the same archive page where you can download it manually and instead click Unity Hub button. That will open installation window in Unity Hub (ignore the version, I selected different one since I already have 2021.3.27 installed)
+or you [download and install Unity Hub](https://unity.com/download), open it and then go back to the same archive page where you can download it manually and instead click Unity Hub button. That will open installation window in Unity Hub.
 
-![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/c6fc0de5-58c6-4fc9-9157-bd77755c0adf)
+![image](https://github.com/viliger2/BRC_CharacterAPI/assets/53978306/f7cfd502-c293-4f68-803d-7b3909c30992)
 
 We don't need anything other than basic Editor, but notice that it also offers installing Visual Studio. Chances are a lot of you already have it, since it ticks it by default. While you don't need it for model replacement methods, we need it for this guide, so this is the easiest way for you to install it. If you still want to install it manually then read the next part.
 
